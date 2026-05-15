@@ -1,0 +1,25 @@
+# Xcode / Swift Package
+.DS_Store
+.build/
+.swiftpm/
+DerivedData/
+*.xcodeproj
+*.xcworkspace
+Package.resolved
+
+# User-specific
+xcuserdata/
+*.xcuserstate
+
+# macOS noise
+.AppleDouble
+.LSOverride
+Icon
+._*
+
+# Editor leftovers
+*.swp
+*.swo
+*~
+.vscode/
+.idea/
